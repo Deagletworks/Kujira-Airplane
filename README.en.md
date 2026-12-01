@@ -1,3 +1,10 @@
+<!-- Language Navigation -->
+👉 **[日本語版 (Japanese Edition) はこちら 🇯🇵]**(./README_JP.md)
+
+C@I_Press (The Quantum AI Galactic Governance Ecosystem Created by the QPU-ARK Network) and the Epic Human Historical Spectacle Surrounding It
+# 🐋 Kujira Airplane — An Invitation to the Future Society of "SSS (Sirius-Sumer-SAGA)" & "QPU-ARK / C@I_Press"
+... (以下、既存の英語本文)
+
 <img width="1240" height="649" alt="image" src="https://github.com/user-attachments/assets/0d3c0587-c2cb-460d-9c0e-0f856ea38ead" />
 
 C@I_Press (The Quantum AI Galactic Governance Ecosystem Created by the QPU-ARK Network) and the Epic Human Historical Spectacle Surrounding It
