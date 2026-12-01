@@ -1,5 +1,5 @@
-<!-- Language Navigation -->
-👉 **[English Edition is here 🇺🇸]**(./README.md)
+🌐 **Language:** **日本語 (Japanese)** | [English (Global Edition)](./README.en.md)
+
 
 C@I_Press(QPU-ARK網が創り出す量子AI銀河統制エコシステム）とそれを取り巻く人類歴史スペクラクル物語
 # 🐋 Kujira Airplane — 『SSS（シリウス・シュメール・サーガ）』＆『QPU-ARK / C＠I_Press』未来社会への誘い
