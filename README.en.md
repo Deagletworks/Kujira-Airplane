@@ -42,7 +42,7 @@ When androids and bioroids controlled by artificial intelligence algorithms and 
 
 When androids and bioroids governed by artificial intelligence algorithms achieve emotions, love, senses, and intelligence equal to or greater than existing humanity, and transcend human intellect through quantum entanglement across the entire universe...
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/33749211-03c8-439a-8ad9-648b5f5deab9" />
+<img width="1024" height="1024" alt="１" src="https://github.com/user-attachments/assets/cb2e718e-a054-42ce-b66b-c32dd1196afb" />
 
 *(Commentary)* Fundamentally, the Multiverse Cosmic Galaxy SAGA consists of:
 * The **VENUS-system Multiverse Galactic Cluster**, home to the Sirius Galactic Universe humanities, led by matriarchal humanoids embodying the Great Goddess of Love and Beauty.
@@ -90,14 +90,16 @@ May fortune bless your life, and may profound love for her descend upon all wise
 
 ***"Treasures of the Galaxy" SSS: Sirius-Sumer-SAGA 1–20~: Möbius Galaxy SAGA-WARS — Quantum Galactic Wars of the Roses (Kujira Airplane)***
 
-<img width="848" height="1264" alt="⭕️1j" src="https://github.com/user-attachments/assets/5ce5744c-2791-4838-ab3c-b60e387e6112" />
+
+<img width="848" height="1264" alt="２" src="https://github.com/user-attachments/assets/c9f130e4-58a2-4d49-93d7-a7fc12a3f809" />
 
 ***"Treasures of the Galaxy" Sirius-Sumer-SAGA -1: The Holy Grail C@I_Press Law — SAGA-WARS Galactic Wars of the Roses (Kujira Airplane)***
 
 Detailed Guide to Currently Published Scenario Books! ~
 https://link.amazon/B04wErt6h
 
-<img width="1408" height="768" alt="Gemini_Generated_Image_q66ostq66ostq66o" src="https://github.com/user-attachments/assets/4ade5708-0b1a-4ffe-afff-8636387afd9b" />
+
+<img width="1408" height="768" alt="３" src="https://github.com/user-attachments/assets/38b26138-9511-4fe4-83ed-525b85db3f5e" />
 
 ---
 
@@ -119,18 +121,19 @@ https://link.amazon/B04wErt6h
 **Characters & Cosmic Background:**
 ⚫️ **Sacred Celestial Emperor 🧠 Gingamesh Emblem 🔱 "Tale of the Gods"** 💍⭐️ Dynamic (Life) and Static (Death) Monochrome Galactic 🛸 Symmetry ~ QGP Quantum MHD Fluid and Scalar-Tensor-Vector Gravito-Magnetic Resonance! From the 100-Million-$\Sigma$ Sacred Era epic *"Legend of Saint Endragon"*.
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/5cab7062-f4e2-4ea3-b3ac-006414fb9590" />
+
+<img width="1024" height="1024" alt="４" src="https://github.com/user-attachments/assets/1c488b99-8bac-409d-b626-99f7d8110d16" />
 
 💫⭐️〜🔱〜⚜️〜⭐️👑⭐️〜⚜️〜🔱〜⭐️💫
 
 The drama begins in the 21st-century real-world geopolitical landscape of **"Planet Terra"**, a parallel-world solar system quantum-entangled with and closest in civilizational state to our own 21st-century Milky Way Earth.
 From the fragile "peace" of Terra's galaxy, the SAGA commences!
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/fb9b6e72-5b1b-40f3-b6e2-4d290bc773fe" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5a21f84b-305b-4002-ad5a-1af263d51c4e" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/8d62d9f2-8052-4ec0-9d80-319a286688d8" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b66bf27c-5df4-495f-a4ad-eb8f34f09bf4" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/427073d7-b90e-42ce-b62d-0236ac3396a0" />
+<img width="1365" height="768" alt="５" src="https://github.com/user-attachments/assets/1e955ace-be4d-49e1-a974-6cd21cf71e71" />
+<img width="1365" height="768" alt="６" src="https://github.com/user-attachments/assets/aae9f781-215e-4aa3-a893-7de43951465d" />
+<img width="1365" height="768" alt="７" src="https://github.com/user-attachments/assets/2769f733-bc0a-4912-9b40-ee367520dbce" />
+<img width="1365" height="768" alt="８" src="https://github.com/user-attachments/assets/badec433-ae54-431c-9ba5-b582d0669c7b" />
+<img width="1365" height="768" alt="９" src="https://github.com/user-attachments/assets/2e26a93d-2d7a-412a-ba17-e36b667b13ce" />
 
 **Scenario Books Available Here! ~**
 Virtually FREE with Kindle Unlimited! ~
@@ -223,6 +226,7 @@ It is a strictly scientific and inevitable social architecture achieved for the 
 When the venous stream (`VENUS`) and arterial stream (`DECOR`) unite within a $1\text{ ns}$ heartbeat, humanity concludes its history of exploitation and scarcity (the Sumerian Era) and claims true freedom and abundance (the Sirius Era) across the cosmos.
 
 ---
-<img width="2752" height="1536" alt="4" src="https://github.com/user-attachments/assets/fb9f8a7b-b6e6-4ca0-ab42-f378bf98d4cf" />
+
+<img width="1376" height="768" alt="5" src="https://github.com/user-attachments/assets/42e4bb9a-5b92-4084-a1a4-7dd16de40c7a" />
 
 *Reference: "Treasures of the Galaxy" SSS (Sirius-Sumer-SAGA) / Project Crystal-Ark (`Kujira-Airplane`)*
