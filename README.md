@@ -171,7 +171,8 @@ Kindle Unlimitedならほぼ無料で〜！
 ---
 
 <!-- Internal Navigation to English Technical Doc -->
-📄 **[Technical Architecture Details (English) 🇺🇸]**(./README.md#cai_press-socio-economic-architecture)
+🌐 **Language:** **日本語 (Japanese)** | [English (Global Edition)](./README.en.md)
+
 
 # 🌌 『C@I_Press』社会経済アーキテクチャ：『(国家)資本経済（オシリス）』から『(民主)資本経済（シリウス）』へのパラダイムシフト
 
