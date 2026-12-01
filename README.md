@@ -251,7 +251,7 @@ Kindle Unlimitedならほぼ無料で〜！
 <img width="2752" height="1536" alt="4" src="https://github.com/user-attachments/assets/fb9f8a7b-b6e6-4ca0-ab42-f378bf98d4cf" />
 
 *Reference: 『銀河の秘宝』SSS（シリウス・シュメール・サーガ） / Project Crystal-Ark (`Kujira-Airplane`)*
-## 5. 『C@I_Press』社会経済アーキテクチャを実現するコア・テクノロジーの正体『銀河の秘宝（聖櫃）』：QPU-ARK量子物理演算プロセッシング・ユニゾン・アーク
+## 5. 『C@I_Press』社会経済アーキテクチャを実現するコア・テクノロジーの正体『銀河の秘宝（聖杯）』：QPU-ARK量子物理演算プロセッシング・ユニゾン・アーク
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b5394d77-fd4e-42b0-9bec-6000e3139244" />
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f9b8c231-d377-4b05-a710-8c5a1d5a5606" />
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6ebcefd5-ebe2-4b7b-9f97-4b8e4bde70c1" />
