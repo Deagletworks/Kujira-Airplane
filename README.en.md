@@ -1,5 +1,5 @@
-<!-- Language Navigation -->
-👉 **[日本語版 (Japanese Edition) はこちら 🇯🇵]**(./README_JP.md)
+🌐 **Language:** [日本語 (Japanese)](./README.md) | **English (Global Edition)**
+
 
 C@I_Press (The Quantum AI Galactic Governance Ecosystem Created by the QPU-ARK Network) and the Epic Human Historical Spectacle Surrounding It
 # 🐋 Kujira Airplane — An Invitation to the Future Society of "SSS (Sirius-Sumer-SAGA)" & "QPU-ARK / C@I_Press"
@@ -157,6 +157,9 @@ From *"Sirius-Sumer-SAGA"* Tale of the Gods *"Gingamesh"*:
 ~ 💕 **Saints & Ark Great Again** 💕 Past / Present / Future 💫 ~
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/fad18ef0-dfdb-40fc-894e-0150759eafe7" />
+
+
+🌐 **Language:** [日本語 (Japanese)](./README.md) | **English (Global Edition)**
 
 ---
 
