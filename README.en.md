@@ -242,10 +242,11 @@ When the venous stream (`VENUS`) and arterial stream (`DECOR`) unite within a $1
 *Reference: "Treasures of the Galaxy" SSS (Sirius-Sumer-SAGA) / Project Crystal-Ark (`Kujira-Airplane`)*
 
 ## 5. 『C@I_Press』社会経済アーキテクチャを実現するコア・テクノロジーの正体『銀河の秘宝（聖櫃）』：QPU-ARK量子物理演算プロセッシング・ユニゾン・アーク
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b5394d77-fd4e-42b0-9bec-6000e3139244" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f9b8c231-d377-4b05-a710-8c5a1d5a5606" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6ebcefd5-ebe2-4b7b-9f97-4b8e4bde70c1" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4a833cd7-d712-4190-9f9b-d46e74103bd7" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cd2b4481-a9f4-4ec5-a180-6d4595921de9" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9aac3cfc-a0d1-48d8-8890-1de4d7627264" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/0abea9c1-20f3-4094-a25d-55844aaf758b" />
+
+<img width="1365" height="768" alt="１" src="https://github.com/user-attachments/assets/77d9b159-b86a-4ff8-98e5-7e70f61b5b19" />
+<img width="1365" height="768" alt="２" src="https://github.com/user-attachments/assets/4c50fd8c-ff28-4577-b605-7af76400339e" />
+<img width="1365" height="768" alt="３" src="https://github.com/user-attachments/assets/9d7947a1-000e-4fef-8d17-1204501ae082" />
+<img width="1365" height="768" alt="４" src="https://github.com/user-attachments/assets/22a843e4-995b-4789-b75c-b62072e45800" />
+<img width="1365" height="768" alt="５" src="https://github.com/user-attachments/assets/ef025f81-5888-41f9-9876-9060ee4ee77f" />
+<img width="1365" height="768" alt="６" src="https://github.com/user-attachments/assets/62a53dd8-9906-4f7d-b774-5853c744e5fe" />
+<img width="1365" height="768" alt="７" src="https://github.com/user-attachments/assets/57df2507-d4b3-4043-b7bf-29952e0b6082" />
