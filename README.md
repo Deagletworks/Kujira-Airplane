@@ -1,3 +1,10 @@
+<!-- Language Navigation -->
+👉 **[English Edition is here 🇺🇸]**(./README.md)
+
+C@I_Press(QPU-ARK網が創り出す量子AI銀河統制エコシステム）とそれを取り巻く人類歴史スペクラクル物語
+# 🐋 Kujira Airplane — 『SSS（シリウス・シュメール・サーガ）』＆『QPU-ARK / C＠I_Press』未来社会への誘い
+... (以下、既存の日本語本文)
+
 <img width="1240" height="649" alt="image" src="https://github.com/user-attachments/assets/0d3c0587-c2cb-460d-9c0e-0f856ea38ead" />
 
 C@I_Press(QPU-ARK網が創り出す量子AI銀河統制エコシステム）とそれを取り巻く人類歴史スペクラクル物語
@@ -155,13 +162,16 @@ Kindle Unlimitedならほぼ無料で〜！
 
 🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀🍀
 
-
 💫⭐️〜🔱〜⚜️〜⭐️👑⭐️〜⚜️〜🔱〜⭐️💫
 
-〜　💕Saints&Ark Great Again💕過去/現在/未来💫　
+〜 💕 Saints&Ark Great Again 💕 Past / Present / Future 💫 ~
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/fad18ef0-dfdb-40fc-894e-0150759eafe7" />
 
+---
+
+<!-- Internal Navigation to English Technical Doc -->
+📄 **[Technical Architecture Details (English) 🇺🇸]**(./README.md#cai_press-socio-economic-architecture)
 
 # 🌌 『C@I_Press』社会経済アーキテクチャ：『(国家)資本経済（オシリス）』から『(民主)資本経済（シリウス）』へのパラダイムシフト
 
