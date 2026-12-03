@@ -339,3 +339,20 @@ Through 2D parameter-sweep simulations evaluating **L2 State Shift** and **Hazar
 ## Contributing & Citation / コントリビューション
 
 We welcome interdisciplinary collaborations across **quantum/non-von Neumann computing, condensed matter physics (multiferroics), 3D genomics, and computational neuroscience**. Please open an Issue or submit a Pull Request to discuss research proposals or simulation benchmarks.
+
+
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/75a44e02-faf1-4306-9851-06b85976801f" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/7a77bbb1-7ddd-4e89-9e82-fa16749c522d" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/6699f25c-b735-49da-9bb2-10837edfd995" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/c4e6c851-a03c-4406-95e4-3d5fd4e20886" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/8d8c4abe-054a-4c54-bb6c-9a014f240cb3" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/89bf312d-56e7-4334-8b27-20f56a9b79b9" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/b64c3d2e-a5bd-4377-a310-75a69a8ec619" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/6124791c-c90a-41d0-a833-7d0f9681fdeb" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/f9b4da2b-0edf-4069-befe-f3361ae155ae" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/3a57f0a8-a26b-437c-be30-77ddd78bfbca" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/bf4ec414-7657-4500-b41d-fdb7eec87445" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/e3fd9ea4-82d3-4a7a-9d89-3598c8fa6b8d" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/af8bccb0-2865-44b7-9bdd-41fea81a8cab" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/bc9d3b3f-4f7b-4429-b3b1-0f30d880043e" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/e885809c-a37e-4fda-9480-a6a5113d9c7f" />
