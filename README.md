@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
+
 🌐 **Language:** **日本語 (Japanese)** | [English (Global Edition)](./README.en.md)
 
 
