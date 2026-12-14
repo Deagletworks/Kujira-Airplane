@@ -516,3 +516,13 @@ This white paper has outlined how **QPU-ARK**—integrating constraint geometry,
 ## BACK to the FUTURE: 🐋 Kujira (Whale) Airplane — An Invitation to Future Society via the "SSS (Sirius-Sumer Saga)" & "QPU-ARK / C@I_Press"
 
 https://github.com/lightquark497-design/Kujira-Airplane/blob/main/README.en.md
+
+<p align="center">
+  <img src="./Crystal -ARK(OPU)C＠I_Press .jpeg" alt="Crystal-ARK-QPU by Deagletworks © Asset of Humanity" width="820">
+</p>
+
+<p align="center">
+  <strong>Crystal-ARK-QPU by Deagletworks © Asset of Humanity</strong><br>
+  C@I_Press アーキテクチャ統合パッケージのイメージ（ファブレス LSI-IP 提供モデル）<br>
+  <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em>
+</p>
