@@ -511,3 +511,8 @@ This white paper has outlined how **QPU-ARK**—integrating constraint geometry,
 * **Phase 1 (Expansion of Empirical Benchmarks)**: Conduct systematic case studies using public Hi-C datasets (e.g., 4D Nucleome, ENCODE) and connectome repositories (e.g., Brain/MINDS) to catalog sweet-spot characteristics across tissues, species, and functional states.  
 * **Phase 2 (Feedback into RTL and Hardware IP Cores)**: Translate calibrated hazard thresholds ${\tau }_{haz}$, boundary projection precision, and 1-clock cutoff logic into RTL hardware architectures (such as 500 MHz pipelined cores) and multiferroic physical compute specifications.  
 * **Phase 3 (PQC × QPU-ARK Integrated Reference Implementation)**: Build an end-to-end reference testbed linking ML-KEM-1024 / ML-DSA-87 cryptographic verification interfaces directly with QPU-ARK hardware boundary enforcement to validate resilience against TOCTOU and runtime ransomware attacks.
+
+
+## BACK to the FUTURE: 🐋 Kujira (Whale) Airplane — An Invitation to Future Society via the "SSS (Sirius-Sumer Saga)" & "QPU-ARK / C@I_Press"
+
+https://github.com/lightquark497-design/Kujira-Airplane/blob/main/README.en.md
