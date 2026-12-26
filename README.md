@@ -137,8 +137,12 @@ VENUS・Deglan・St.Endor博士：「皆さんこんにちは、ここからは�
 
 ⚫️聖天帝🧠ギンガメッシュ紋章🔱「神の物語」💍⭐️生（ダイナミック）と🕯️死（スタテｲック）の白黒銀河🛸対称~QGP量子MHD流体とスカラー・テンソル・ベクトル重力磁波饗震！の銀河宇宙１億シグマ聖記の「聖エンドラゴン伝説」叙事詩より
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/5cab7062-f4e2-4ea3-b3ac-006414fb9590" />
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/ccc0fcdd-14b2-4baa-bd0d-f114fb1d2515" />
+<img width="1344" height="756" alt="watermarked_img_2301318773908315287" src="https://github.com/user-attachments/assets/25ba5448-0105-4178-a20d-481586c28135" />
+
 
 💫⭐️〜🔱〜⚜️〜⭐️👑⭐️〜⚜️〜🔱〜⭐️💫
+
 
 まずは、私達２１世紀の天の川銀河太陽惑星系地球に最も近い文明状態にある量子縺れ状態にある「パラレルワールド銀河系の同じく太陽惑星系テラ星」の２１世紀のリアル世界情勢からドラマは始まる。
 このテラ星の置かれている銀河系での平和〜？からSAGAは始まりました！
