@@ -132,7 +132,8 @@ https://link.amazon/B04wErt6h
 
 
 <img width="1024" height="1024" alt="４" src="https://github.com/user-attachments/assets/1c488b99-8bac-409d-b626-99f7d8110d16" />
-
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/ccc0fcdd-14b2-4baa-bd0d-f114fb1d2515" />
+<img width="1344" height="756" alt="watermarked_img_2301318773908315287" src="https://github.com/user-attachments/assets/25ba5448-0105-4178-a20d-481586c28135" />
 💫⭐️〜🔱〜⚜️〜⭐️👑⭐️〜⚜️〜🔱〜⭐️💫
 
 The drama begins in the 21st-century real-world geopolitical landscape of **"Planet Terra"**, a parallel-world solar system quantum-entangled with and closest in civilizational state to our own 21st-century Milky Way Earth.
