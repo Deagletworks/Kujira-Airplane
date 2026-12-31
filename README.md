@@ -47,7 +47,7 @@ C@I_Press(QPU-ARK網が創り出す量子AI銀河統制エコシステム）と�
 • 7. 2026年11月、日本の原風景：含城石花県（水大城）の小さな共同ラボで高専生・大学院生が灯す「種火（Origin Energy Core）」と特異点（シンギュラリティ）の描写。
 
 • 8. QPU-ARKによる物理防衛：ノイマン型との比較における、16元数位相の直接書き込みと1ナノ秒未満の物理クロックフリーズ技術の登場。
-<img width="1200" height="653" alt="image" src="https://github.com/user-attachments/assets/b976fe0f-8fd5-42eb-9bce-640d5d6b018a" />
+
 <img width="1344" height="756" alt="C＠I＿Press  CRYSTAL-ARK図形" src="https://github.com/user-attachments/assets/25f27ec3-d478-4ee6-a2a3-5fa69df931a4" />
 
 
