@@ -537,7 +537,7 @@ https://github.com/lightquark497-design/Kujira-Airplane
 </p>
 
 <p align="center">
-  <strong>Crystal-ARK-QPU by Deagletworks © Asset of Humanity</strong><br>
+  <strong>CRYSTAL-ARK™ powered by C@I_Press / Deagletworks © Asset of Humanity</strong><br>
   C@I_Press アーキテクチャ統合パッケージのイメージ（ファブレス LSI-IP 提供モデル）<br>
   <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em>
 </p>
